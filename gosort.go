@@ -1,3 +1,7 @@
+// Murad Salimov 251ADB094
+// Resources used: RTU lab instructions, ChatGPT (initial implementation assistance).
+// The initial implementation was later modified by me.
+
 package main
 
 import (
